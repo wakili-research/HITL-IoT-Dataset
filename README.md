@@ -211,10 +211,9 @@ For model training, apply the **provided split assignments**, fit preprocessing 
 
 **Associated accepted manuscript:**
 
-> Wakili, A., Idris, M., and Bakkali, S. *HITL-IoT: A Reproducible Dataset and Benchmark for Studying Trustworthy Human–AI Collaboration, Oversight Mechanisms, and Selective Deferral in IoT Cybersecurity.*
+> Wakili, A., Idris, M., and Bakkali, S. *HITL-IoT: A Reproducible Dataset and Benchmark for Studying Trustworthy Human–AI Collaboration, Oversight Mechanisms, and Selective Deferral in IoT Cybersecurity. TBench 2026, 6. https://doi.org/10.66834/13jfp166.*
 
 **Journal:** [*BenchCouncil Transactions on Benchmarks, Standards and Evaluations* (TBench)](https://journal.benchcouncil.org/TBench)  
-**Publication status:** Accepted for publication; currently in copyediting. Final article DOI, volume, issue and page details are pending.
 
 For reproducible research, cite **both the associated article and the exact dataset version**. Use [`CITATION.cff`](CITATION.cff) for the current citation metadata; add the verified Zenodo v1.1 DOI after its corresponding deposit is published. The article DOI and the dataset DOI are separate identifiers.
 
